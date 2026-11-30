@@ -6,8 +6,7 @@
 
 body {
 	font:
-		300 1.125rem "Libre+Franklin",
-		Helvetica,
+		300 1.125rem Helvetica,
 		sans-serif;
 
 	line-height: 1.5;
@@ -110,10 +109,6 @@ section {
 
 /* blocks end */
 
-.margin-top {
-	margin-top: 2rem;
-}
-
 .head-flex {
 	align-items: center;
 	display: flex;
@@ -206,7 +201,6 @@ ul#sub-nav-menu li {
 
 nav a,
 ul#overlay a,
-div.read-article a,
 a.btn {
 	text-decoration: none;
 	color: inherit;
@@ -225,13 +219,6 @@ a.btn:hover {
 	color: white;
 	background-color: #262626;
 	border-color: #262626;
-	border-radius: 0.25rem;
-}
-
-div.read-article:hover {
-	text-decoration: none;
-	color: white;
-	background-color: #262626;
 }
 
 main {
@@ -244,23 +231,6 @@ blockquote {
 	padding: 1rem 2rem;
 	font-style: italic;
 	border-left: 4px solid #c9d4de;
-}
-
-#fullHeight {
-	height: 100vh;
-}
-
-div#align_right {
-	position: relative;
-	height: 10rem;
-	/*no margin-bottom due to position absolute for inner div*/
-}
-
-div#align_right h2 {
-	font:
-		3rem "Merriweather",
-		serif;
-	margin-bottom: 1rem;
 }
 
 article#works {
@@ -421,62 +391,6 @@ footer p:nth-of-type(2) {
 	margin-right: 3rem;
 }
 
-#no-move {
-	/*width of outer-zone + a couple px*/
-	width: 17.5rem;
-	margin-right: 3rem;
-}
-
-.boundary {
-	/*width and height of green-line, background-clolor of body*/
-	/*NO MARGIN!!!!*/
-	width: 10rem;
-	background-color: #f7faff;
-}
-
-div#game {
-	display: flex;
-	align-items: center;
-	margin-top: 1rem;
-	/*needs height so the following text does not move*/
-	height: 5rem;
-}
-
-#green-line {
-	width: 10rem;
-	background-color: yellowgreen;
-	height: 0.75rem;
-	border-radius: 0.5rem;
-	cursor: grab;
-}
-
-#outer-zone {
-	width: 16rem;
-	border: none;
-	/*bckg color of body*/
-	background-color: #f7faff;
-}
-
-#inner-zone {
-	margin: 0.5rem 0.5rem 0.5rem 0rem;
-	height: 4rem;
-	border: dashed 2px #d5dadf;
-	width: 15rem;
-	font:
-		800 1.2rem "Merriweather",
-		sans-serif;
-	text-align: center;
-	line-height: 4rem;
-}
-
-.same-zones {
-	/*change bckg color in JS also*/
-	background-color: white;
-	/*change border in JS also*/
-	border-radius: 0.5rem;
-	/*font of paragraph*/
-}
-
 ul#social {
 	display: flex;
 	flex-wrap: wrap;
@@ -498,33 +412,6 @@ ul#social img {
 ul#social img:hover {
 	opacity: 0.7;
 	transition: all 0.2s ease-in-out;
-}
-
-article.prototypes a {
-	position: relative;
-}
-
-article.prototypes a:before {
-	content: "";
-	position: absolute;
-	top: -24px;
-	right: -24px;
-	width: 64px;
-	height: 64px;
-	border-radius: 50%;
-	background: rgba(255, 255, 255, 0.9) url("images/figma-logo.svg") 50% 50% no-repeat;
-	background-size: 20px;
-	box-shadow: 0 4px 8px #d3dff3;
-	transition: all 2s ease-in-out;
-}
-
-img.icon {
-	width: 1rem;
-	height: 1rem;
-}
-
-.featured {
-	border-radius: 0.5rem;
 }
 
 a.pdf {
@@ -570,17 +457,6 @@ figure img {
 	background-color: transparent !important;
 	border-radius: 0.5rem;
 }
-figcaption {
-	margin-top: 1rem;
-	font-size: 0.875rem;
-	display: block;
-	line-height: 1.5;
-}
-
-.m-size {
-	width: 600px;
-}
-
 .fancybox-custom .fancybox-button {
 	background: transparent;
 }
@@ -589,19 +465,25 @@ figcaption {
 	cursor: default;
 }
 
+figcaption,
+p.caption {
+	margin-top: 1rem;
+	font-size: 0.875rem;
+	display: block;
+	line-height: 1.5;
+}
+
+p.caption {
+	margin-bottom: 0;
+}
+
+.m-size {
+	width: 600px;
+}
+
 @media only screen and (max-width: 420px) {
-	h1 {
-		font-size: 2rem;
-	}
-
-	div.hero {
-		flex-direction: column;
-	}
-
 	ul#social img {
-		box-shadow: none;
 		width: 2.5rem;
-		border-radius: 0;
 	}
 }
 
@@ -618,7 +500,6 @@ figcaption {
 		display: grid;
 		grid-column-gap: 2rem;
 		grid-row-gap: 2rem;
-		margin-top: 2rem;
 		margin: 2rem 0;
 	}
 
@@ -626,21 +507,8 @@ figcaption {
 		gap: 1rem;
 	}
 
-	div#align_right div {
-		position: static;
-	}
-
-	div#align_right {
-		height: initial;
-		margin-bottom: 5rem;
-	}
-
 	div.read-flex {
 		width: auto;
-	}
-
-	ul#overlay li {
-		font-size: 3rem;
 	}
 }
 
@@ -771,11 +639,6 @@ figcaption {
 		margin-top: 2.5rem;
 	}
 
-	div#game,
-	.no-display {
-		display: none;
-	}
-
 	div.hero {
 		flex-direction: column;
 	}
@@ -802,10 +665,6 @@ figcaption {
 		display: none !important;
 	}
 
-	div#wrapper {
-		width: 90%;
-	}
-
 	div#head-flex {
 		display: flex !important;
 	}
@@ -819,10 +678,6 @@ figcaption {
 		color: white;
 	}
 
-	main {
-		margin: 4rem 0;
-	}
-
 	article.grid {
 		display: grid;
 		grid-column-gap: 2rem;
@@ -834,10 +689,6 @@ figcaption {
 	.grid img {
 		width: 300px;
 		height: 200px;
-	}
-
-	.grid.two {
-		grid-template-columns: 1fr, 1fr;
 	}
 
 	.grid.two img {
@@ -884,9 +735,6 @@ figcaption {
 	width: 1.25rem;
 	height: 1.25rem;
 	margin-right: 0.5rem;
-}
-
-.icon-bg svg {
 	color: #E80077;
 }
 
@@ -905,8 +753,7 @@ p + ul {
 }
 .jumbo {
 	font:
-		600 3rem "Libre+Franklin",
-		Helvetica,
+		600 3rem Helvetica,
 		sans-serif;
 	margin: 0;
 }
